@@ -1,23 +1,45 @@
 # Merhaba, ben Sedanur Arslan 👋
 
-Yazılım Mühendisliği öğrencisiyim. Full-stack ve backend geliştirme, veri analizi, makine öğrenmesi ve oyun geliştirme alanlarında projeler üretiyorum.
+Yazılım Mühendisliği öğrencisiyim. Full-stack ve backend geliştirme, gerçek zamanlı sistemler, veri analizi, makine öğrenmesi ve oyun geliştirme alanlarında projeler üretiyorum.
 
-## Odak Alanlarım
-- Web ve backend uygulamaları
-- Gerçek zamanlı iletişim sistemleri
-- Veri analizi ve makine öğrenmesi
-- Oyun geliştirme
-
-## Teknolojiler
-
-ağırlıklı olarak **C#**, **.NET**, **C++**, **Python**, **JavaScript**, **HTML/CSS**, **React** ve **SQL** ile çalışıyorum.
+## Teknik Odak Alanlarım
+- **Backend & API:** C#, .NET ve ASP.NET Core ile REST API geliştirme
+- **Web:** JavaScript, HTML/CSS ve React ile kullanıcı arayüzleri
+- **Gerçek zamanlı sistemler:** WebSocket ve WebRTC ile anlık iletişim
+- **Veri & ML:** Python ve Jupyter Notebook ile veri analizi ve model denemeleri
+- **Oyun geliştirme:** Unity ve C# ile etkileşimli 3D oyunlar
 
 ## Öne Çıkan Projeler
-- [ArslanChat](https://github.com/Sedarslan25/arslanchat-realtime-platform) — WebSocket, WebRTC ve dosya paylaşımı kullanan gerçek zamanlı iletişim platformu.
-- [CareerTrack API](https://github.com/Sedarslan25/careertrack-api) — İş başvurularını takip etmek için ASP.NET Core REST API.
-- [Cyber Attack: 3D Quiz Game](https://github.com/Sedarslan25/cyber-attack-3d-quiz) — Siber saldırı senaryolu Unity 3D eğitim oyunu.
-- [FocusFlow](https://github.com/Sedarslan25/focusflow-task-planner) — Öncelik ve filtre desteği sunan React görev planlayıcısı.
-- [Heart Disease ML Analysis](https://github.com/Sedarslan25/heart-disease-ml-analysis) — Kalp hastalığı verisi üzerinde veri analizi ve makine öğrenmesi çalışması.
+
+### [ArslanChat — Gerçek Zamanlı İletişim Platformu](https://github.com/Sedarslan25/arslanchat-realtime-platform)
+Bu projede kullanıcıların anlık mesajlaşabilmesi, dosya paylaşabilmesi ve sesli/görüntülü görüşme yapabilmesi için full-stack bir iletişim uygulaması geliştirdim. Anlık sohbet akışında **WebSocket**, eşler arası sesli ve görüntülü iletişimde ise **WebRTC** kullandım. Mesaj geçmişi ve dosya paylaşımı özellikleriyle, yalnızca basit bir sohbet ekranı değil, daha kapsamlı bir iletişim deneyimi oluşturmaya odaklandım.
+
+**Kullandığım teknolojiler:** JavaScript, WebSocket, WebRTC, frontend-backend entegrasyonu.
+
+### [CareerTrack API — İş Başvuru Takip Servisi](https://github.com/Sedarslan25/careertrack-api)
+İş başvurularını tek noktadan takip etmek için **C# ve ASP.NET Core** ile REST mimarisine uygun bir backend API geliştirdim. Uygulama; başvuru kayıtlarını oluşturma, listeleme ve güncelleme gibi işlemleri HTTP endpoint’leri üzerinden yönetmeyi hedefliyor. Bu projede controller yapısı, veri modelleri, servis katmanı ve API tasarım prensipleri üzerinde çalıştım.
+
+**Kullandığım teknolojiler:** C#, .NET, ASP.NET Core, REST API, HTTP endpoint’leri.
+
+### [Cyber Attack: 3D Quiz Game — Siber Güvenlik Eğitim Oyunu](https://github.com/Sedarslan25/cyber-attack-3d-quiz)
+Unity ile geliştirdiğim bu 3D oyunda oyuncu, siber saldırı altındaki bir laboratuvarda ilerleyerek soruları çözüyor. Görev akışı, çoktan seçmeli soru sistemi, sahne geçişleri ve kullanıcı arayüzü üzerinden etkileşimli bir öğrenme deneyimi tasarladım. Oyun, siber güvenlik temasını eğitimsel bir quiz yapısıyla birleştiriyor.
+
+**Kullandığım teknolojiler:** Unity, C#, 3D sahne yönetimi, UI/UX, oyun mantığı.
+
+### [FocusFlow — React Görev Planlayıcı](https://github.com/Sedarslan25/focusflow-task-planner)
+Günlük görevleri daha düzenli yönetmek için React tabanlı bir görev planlama arayüzü geliştirdim. Kullanıcıların görevleri önceliklendirmesi, filtrelemesi ve farklı durumlara göre takip etmesi için bileşen tabanlı bir yapı kullandım. Responsive tasarım yaklaşımıyla farklı ekran boyutlarında kullanılabilir bir arayüz hedefledim.
+
+**Kullandığım teknolojiler:** React, JavaScript, HTML/CSS, bileşen tabanlı arayüz geliştirme.
+
+### [Heart Disease ML Analysis — Veri Analizi ve Makine Öğrenmesi](https://github.com/Sedarslan25/heart-disease-ml-analysis)
+Kalp hastalığı veri seti üzerinde veri analizi ve makine öğrenmesi denemeleri yaptım. Jupyter Notebook ortamında veriyi inceleyerek değişkenler arasındaki ilişkileri analiz ettim, veri hazırlama adımlarını uyguladım ve farklı tahmin yaklaşımlarını değerlendirdim. Proje, veri odaklı problem çözme sürecini deneyimlememe yardımcı oldu.
+
+**Kullandığım teknolojiler:** Python, Jupyter Notebook, veri analizi, makine öğrenmesi.
+
+### [WebRTC Peer-to-Peer Chat — C# Signaling Sunuculu Sohbet](https://github.com/Sedarslan25/webrtc-peer-to-peer-chat)
+Tarayıcılar arasında doğrudan veri kanalı üzerinden mesajlaşma sağlayan bir WebRTC uygulaması geliştirdim. Bağlantı kurulumunda gereken sinyalleşme sürecini yönetmek için **C# WebSocket signaling server** kullandım. Bu projede WebRTC bağlantı akışını, DataChannel kullanımını ve istemci-sunucu koordinasyonunu pratik ettim.
+
+**Kullandığım teknolojiler:** WebRTC DataChannels, C#, WebSocket signaling server, HTML, JavaScript.
 
 ## İletişim
 - [LinkedIn](https://www.linkedin.com/in/sedanur-arslan-9a78682b4)

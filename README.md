@@ -1,57 +1,58 @@
-# Merhaba, ben Sedanur Arslan 👋
+<img src="https://raw.githubusercontent.com/Sedarslan25/Sedarslan25/main/assets/sedanur.svg" width="100%" alt="Sedanur Arslan · Yazılım mühendisliği · Web geliştirme, veri analizi ve Unity">
 
-Yazılım Mühendisliği öğrencisiyim. Full-stack ve backend geliştirme, gerçek zamanlı sistemler, veri analizi, makine öğrenmesi ve oyun geliştirme alanlarında projeler üretiyorum.
+Merhaba, ben **Sedanur**. Yazılım mühendisliği öğrencisiyim. C# ve JavaScript ile web uygulamaları geliştiriyor, Unity ile oyunlar ve artırılmış gerçeklik deneyimleri tasarlıyorum. Python projelerimde veri analizi ve makine öğrenmesi üzerine çalışıyorum.
 
-## Teknik Odak Alanlarım
-- **Backend & API:** C#, .NET ve ASP.NET Core ile REST API geliştirme
-- **Web:** JavaScript, HTML/CSS ve React ile kullanıcı arayüzleri
-- **Gerçek zamanlı sistemler:** WebSocket ve WebRTC ile anlık iletişim
-- **Veri & ML:** Python ve Jupyter Notebook ile veri analizi ve model denemeleri
-- **Oyun geliştirme:** Unity ve C# ile etkileşimli 3D oyunlar
+**Staj ve junior yazılım geliştirme fırsatlarına açığım.** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/sedanur-arslan-9a78682b4) &nbsp; · &nbsp; [sedanurarslan2003@gmail.com](mailto:sedanurarslan2003@gmail.com)
 
-## Öne Çıkan Projeler
+## Seçili projeler
 
-### [AR Check — Artırılmış Gerçeklik Test Laboratuvarı](https://github.com/Sedarslan25/AR-Check)
+<a href="https://github.com/Sedarslan25/AR-Check"><img align="right" width="104" alt="AR Check uygulama simgesi" src="https://raw.githubusercontent.com/Sedarslan25/AR-Check/main/Assets/G24/G24Icon.png"></a>
 
-Telefon kamerası masayı gösterdiği halde bir 3B nesnenin neden yerleşmediğini inceleyen bir Android uygulaması geliştirdim. Yüzey algılama ve dokunma sonuçlarını bir tanı panelinde topladım. Dört hata senaryosunu gerçek oturum verilerini etkilemeden denemek için bir simülasyon laboratuvarı ekledim.
+### [AR Check](https://github.com/Sedarslan25/AR-Check)
 
-**Kullandığım teknolojiler** · Unity, C#, AR Foundation, ARCore
+Kamera masayı görüyor ama sanal nesne neden yerleşmiyor? AR Check, yüzey algılamadan dokunma sonucuna kadar her adımı gösteriyor. Dört hata senaryosunu ayrı bir laboratuvarda deneyebiliyorsunuz.
 
-[Telefon ve Unity demolarını izle](https://github.com/Sedarslan25/AR-Check#demo-videoları)
+`Unity` `C#` `AR Foundation` `ARCore` &nbsp; [Telefon ve Unity demolarını izle →](https://github.com/Sedarslan25/AR-Check#demo-videoları)
 
-### [ArslanChat — Gerçek Zamanlı İletişim Platformu](https://github.com/Sedarslan25/arslanchat-realtime-platform)
-Bu projede kullanıcıların anlık mesajlaşabilmesi, dosya paylaşabilmesi ve sesli/görüntülü görüşme yapabilmesi için full-stack bir iletişim uygulaması geliştirdim. Anlık sohbet akışında **WebSocket**, eşler arası sesli ve görüntülü iletişimde ise **WebRTC** kullandım. Mesaj geçmişi ve dosya paylaşımı özellikleriyle, yalnızca basit bir sohbet ekranı değil, daha kapsamlı bir iletişim deneyimi oluşturmaya odaklandım.
+<br clear="all">
 
-**Kullandığım teknolojiler:** JavaScript, WebSocket, WebRTC, frontend-backend entegrasyonu.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Sedarslan25/arslanchat-realtime-platform"><img width="100%" src="https://raw.githubusercontent.com/Sedarslan25/arslanchat-realtime-platform/main/docs/screenshots/main-dashboard.png" alt="ArslanChat kanal ve sohbet ekranı"></a>
 
-### [CareerTrack API — İş Başvuru Takip Servisi](https://github.com/Sedarslan25/careertrack-api)
+### [ArslanChat](https://github.com/Sedarslan25/arslanchat-realtime-platform)
 
-İş başvurularını kaydetmek, durumlarını değiştirmek ve görüşme aşamasındaki kayıtları filtrelemek için ASP.NET Core Minimal API kullandım. Örnek verileri bellekte tutarak servisin veritabanı kurulmadan denenebilmesini sağladım.
+Kanal sohbeti, özel mesajlar, dosya paylaşımı ve tarayıcı üzerinden görüntülü görüşme için geliştirdiğim iletişim platformu.
 
-**Kullandığım teknolojiler** · C#, .NET, ASP.NET Core Minimal API
+`Node.js` `WebSocket` `WebRTC`
 
-### [Cyber Attack: 3D Quiz Game — Siber Güvenlik Eğitim Oyunu](https://github.com/Sedarslan25/cyber-attack-3d-quiz)
-Unity ile geliştirdiğim bu 3D oyunda oyuncu, siber saldırı altındaki bir laboratuvarda ilerleyerek soruları çözüyor. Görev akışı, çoktan seçmeli soru sistemi, sahne geçişleri ve kullanıcı arayüzü üzerinden etkileşimli bir öğrenme deneyimi tasarladım. Oyun, siber güvenlik temasını eğitimsel bir quiz yapısıyla birleştiriyor.
+[Arayüzü incele →](https://github.com/Sedarslan25/arslanchat-realtime-platform#ekran-görüntüleri)
 
-**Kullandığım teknolojiler:** Unity, C#, 3D sahne yönetimi, UI/UX, oyun mantığı.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Sedarslan25/cyber-attack-3d-quiz"><img width="100%" src="https://raw.githubusercontent.com/Sedarslan25/cyber-attack-3d-quiz/main/docs/screenshots/quiz-gameplay.png" alt="Cyber Attack oyun içi soru ekranı"></a>
 
-### [FocusFlow — React Görev Planlayıcı](https://github.com/Sedarslan25/focusflow-task-planner)
-Günlük görevleri daha düzenli yönetmek için React tabanlı bir görev planlama arayüzü geliştirdim. Kullanıcıların görevleri önceliklendirmesi, filtrelemesi ve farklı durumlara göre takip etmesi için bileşen tabanlı bir yapı kullandım. Responsive tasarım yaklaşımıyla farklı ekran boyutlarında kullanılabilir bir arayüz hedefledim.
+### [Cyber Attack](https://github.com/Sedarslan25/cyber-attack-3d-quiz)
 
-**Kullandığım teknolojiler:** React, JavaScript, HTML/CSS, bileşen tabanlı arayüz geliştirme.
+Oyuncunun üç boyutlu bir laboratuvarda görevleri takip ederek siber güvenlik sorularını yanıtladığı Türkçe bilgi oyunu.
 
-### [Heart Disease ML Analysis — Veri Analizi ve Makine Öğrenmesi](https://github.com/Sedarslan25/heart-disease-ml-analysis)
-Kalp hastalığı veri seti üzerinde veri analizi ve makine öğrenmesi denemeleri yaptım. Jupyter Notebook ortamında veriyi inceleyerek değişkenler arasındaki ilişkileri analiz ettim, veri hazırlama adımlarını uyguladım ve farklı tahmin yaklaşımlarını değerlendirdim. Proje, veri odaklı problem çözme sürecini deneyimlememe yardımcı oldu.
+`Unity` `C#` `Cinemachine`
 
-**Kullandığım teknolojiler:** Python, Jupyter Notebook, veri analizi, makine öğrenmesi.
+[Oynanış videosunu izle →](https://github.com/Sedarslan25/cyber-attack-3d-quiz#oynanış-videosu)
 
-### [WebRTC Peer-to-Peer Chat — C# Signaling Sunuculu Sohbet](https://github.com/Sedarslan25/webrtc-peer-to-peer-chat)
-Tarayıcılar arasında doğrudan veri kanalı üzerinden mesajlaşma sağlayan bir WebRTC uygulaması geliştirdim. Bağlantı kurulumunda gereken sinyalleşme sürecini yönetmek için **C# WebSocket signaling server** kullandım. Bu projede WebRTC bağlantı akışını, DataChannel kullanımını ve istemci-sunucu koordinasyonunu pratik ettim.
+</td>
+</tr>
+</table>
 
-**Kullandığım teknolojiler:** WebRTC DataChannels, C#, WebSocket signaling server, HTML, JavaScript.
+## Diğer çalışmalarım
 
-## İletişim
-- [LinkedIn](https://www.linkedin.com/in/sedanur-arslan-9a78682b4)
-- [sedanurarslan2003@gmail.com](mailto:sedanurarslan2003@gmail.com)
+| Proje | Uygulama | Teknolojiler |
+| --- | --- | --- |
+| [CareerTrack API](https://github.com/Sedarslan25/careertrack-api) | İş başvurularını durumlarına göre filtreleyen REST servisi | C#, ASP.NET Core |
+| [FocusFlow](https://github.com/Sedarslan25/focusflow-task-planner) | Öncelik ve kategoriye göre görev planlama | React, Vite |
+| [Kalp hastalığı verileri](https://github.com/Sedarslan25/heart-disease-ml-analysis) | 920 kayıt üzerinde veri analizi ve iki modelin karşılaştırması | Python, Jupyter |
+| [WebRTC Chat](https://github.com/Sedarslan25/webrtc-peer-to-peer-chat) | İki tarayıcı arasında doğrudan metin iletimi | WebRTC, .NET |
+| [Hafıza Oyunu](https://github.com/Sedarslan25/android-memory-match-game) | Dört temalı kart eşleştirme oyunu ve yerel skor takibi | Java, Android |
 
-Staj ve junior yazılım geliştirme fırsatlarına açığım.
+[Tüm projelerimi incele →](https://github.com/Sedarslan25?tab=repositories)

@@ -4,6 +4,16 @@ Merhaba, ben **Sedanur**. Yazılım mühendisliği öğrencisiyim. C# ve JavaScr
 
 **Staj ve junior yazılım geliştirme fırsatlarına açığım.** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/sedanur-arslan-9a78682b4) &nbsp; · &nbsp; [sedanurarslan2003@gmail.com](mailto:sedanurarslan2003@gmail.com)
 
+## Kullandığım diller ve teknolojiler
+
+**Programlama dilleri ve web**
+
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CS.svg" alt="C#" title="C#" width="40" height="40"> &nbsp;<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CPP.svg" alt="C++" title="C++" width="40" height="40"> &nbsp;<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/C.svg" alt="C" title="C" width="40" height="40"> &nbsp;<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Java-Dark.svg" alt="Java" title="Java" width="40" height="40"> &nbsp;<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" alt="Python" title="Python" width="40" height="40"> &nbsp;<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg" alt="JavaScript" title="JavaScript" width="40" height="40"> &nbsp;<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/HTML.svg" alt="HTML" title="HTML" width="40" height="40"> &nbsp;<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CSS.svg" alt="CSS" title="CSS" width="40" height="40">
+
+**Teknolojiler ve araçlar**
+
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/DotNet.svg" alt=".NET" title=".NET" width="40" height="40"> &nbsp;<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/React-Dark.svg" alt="React" title="React" width="40" height="40"> &nbsp;<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NodeJS-Dark.svg" alt="Node.js" title="Node.js" width="40" height="40"> &nbsp;<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/FastAPI.svg" alt="FastAPI" title="FastAPI" width="40" height="40"> &nbsp;<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Unity-Dark.svg" alt="Unity" title="Unity" width="40" height="40"> &nbsp;<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/AndroidStudio-Dark.svg" alt="Android Studio" title="Android Studio" width="40" height="40"> &nbsp;<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg" alt="Git" title="Git" width="40" height="40"> &nbsp;<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Docker.svg" alt="Docker" title="Docker" width="40" height="40">
+
 ## Seçili projeler
 
 <a href="https://github.com/Sedarslan25/AR-Check"><img align="right" width="104" alt="AR Check uygulama simgesi" src="https://raw.githubusercontent.com/Sedarslan25/AR-Check/main/Assets/G24/G24Icon.png"></a>
